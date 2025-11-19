@@ -1,0 +1,147 @@
+.header {
+    background: #3b5998;
+    width: 100%;
+    height: 80px;
+}
+
+body {
+    margin: 0px;
+    font-family: helvetica neue, helvetica, Arial, sans-serif;
+}
+
+
+.logo-text {
+    margin-left: 170px;
+    text-decoration: none;
+    color: #fff;
+    font-size: 35px;
+    font-weight: bold;
+    font-family: helvetica neue, helvetica, Arial, sans-serif;
+}
+
+.logo {
+    width: 50%;
+    padding-top: 32px;
+    float: left;
+
+}
+
+.log-in {
+    width: 50%;
+    float: left;
+    padding-top: 10px;
+}
+
+.login-label {
+    color: #fff;
+    font-size: 11px;
+}
+
+.login-controls {
+    margin-left: 115px;
+}
+
+.forgotten {
+    color: #9cb4d8;
+    text-decoration: none;
+    font-size: 11px;
+}
+
+.sub-btn {
+    background: #4267b2;
+    color: #fff;
+    border-color: #29487d;
+    height: 20px;
+    margin-left: 1px;
+    cursor: pointer;
+}
+
+.sub-btn:hover {
+    background: #29487d;
+}
+
+.main-body {
+    width: 100%;
+    height: 550px;
+    background: linear-gradient(white, #D3D8E8);
+}
+
+.left-section {
+    width: 50%;
+    float: left;
+    padding-left: 134px;
+    padding-top: 52px;
+}
+
+.right-section {
+    width: 38%;
+    float: left;
+}
+
+img {
+    width: 581px;
+}
+.para{
+    font-weight: bold;
+    font-size: 21px;
+}
+.para1{
+    font-size: 30px;
+    margin-bottom: 0;
+    font-weight: bold;
+}
+.para2{
+    margin-top: 4px;
+}
+.fnln{
+    height: 27px;
+    padding-right: 3px;
+    margin-right: 3px;
+    margin-top: 2px;
+    margin-top: 2px;
+    margin-bottom: 2px;
+
+}
+.inputs{
+    width: 342px;
+   margin-top: 5px;
+   margin-bottom: 5px;
+}
+#birthday{
+    font-weight: bold;
+    font-size: 20px;
+    margin-top: 5px;
+    margin-left: 4px;
+    margin-bottom: 0;
+}
+.dob{
+    height: 24px;
+    padding-top: 0;
+}
+#dob-para{
+    font-size: 9px;
+}
+.gender{
+    font-size: 14px;
+}
+#para3{
+    font-size: 9px;
+}
+.sign-up{
+    background: green;
+    color: #fff;
+    border: none;
+    height: 29px;
+    width: 136px;
+    font-size: 19px;
+    border-radius: 4px;
+    cursor: pointer;
+}
+.sign-up:hover{
+    background: rgb(0, 83, 0);
+}
+#footer{
+    text-decoration: none;
+    font-size: 12px;
+    color: black;
+}
